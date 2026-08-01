@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Hannah ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    height:100vh;
+    overflow:hidden;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-family:Poppins,sans-serif;
+
+    background:
+    linear-gradient(-45deg,#ff4d6d,#ff758f,#ff9eb5,#ffd6e0);
+
+    background-size:400% 400%;
+
+    animation:bg 12s infinite;
+
+}
+
+
+
+@keyframes bg{
+
+    0%{background-position:0% 50%}
+
+    50%{background-position:100% 50%}
+
+    100%{background-position:0% 50%}
+
+}
+
+
+
+.container{
+    width:90%;
+    max-width:750px;
+    height:85vh;
+    position: relative;
+
+    padding:40px;
+
+    border-radius:35px;
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(20px);
+
+    color:white;
+
+    text-align:center;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.3);
+
+    position:relative;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+
+    overflow:hidden;
+
+    z-index:2;
+}
+
+
+
+
+h1{
+
+    font-family:"Great Vibes";
+
+    font-size:85px;
+
+}
+
+
+
+.intro{
+
+    font-size:20px;
+
+    line-height:1.7;
+
+}
+
+
+
+/* TIMER */
+
+
+.timer-title{
+
+    margin-top:25px;
+
+    font-size:26px;
+
+    font-weight:bold;
+
+}
+
+
+
+.timer{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:12px;
+
+    flex-wrap:wrap;
+
+    margin:25px 0;
+
+}
+
+
+
+.time-box{
+
+    background:rgba(255,255,255,.25);
+
+    padding:15px;
+
+    border-radius:15px;
+
+    min-width:90px;
+
+}
+
+
+
+.time-box span{
+
+    display:block;
+
+    font-size:30px;
+
+    font-weight:bold;
+
+}
+
+
+
+
+
+/* BUTTONS */
+
+
+.buttons{
+
+    height:180px;
+
+    position:relative;
+
+    margin-top:35px;
+
+    overflow:hidden;
+
+}
+
+
+
+button{
+
+    padding:18px 45px;
+
+    border:none;
+
+    border-radius:50px;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+}
+
+
+
+#yes{
+
+    background:#ff1744;
+
+    color:white;
+
+    box-shadow:0 0 25px #ff1744;
+
+    transition:.3s;
+
+}
+
+
+
+#yes:hover{
+
+    transform:scale(1.1);
+
+}
+
+
+
+#no{
+
+    position:absolute;
+
+    left:60%;
+
+    top:30px;
+
+    background:white;
+
+    color:#ff1744;
+
+}
+
+
+
+
+
+/* MESSAGE */
+
+
+#message{
+    display:none;
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    padding:35px;
+
+    overflow-y:auto;
+
+    background:
+    rgba(255,105,135,0.95);
+
+    border-radius:35px;
+
+    z-index:10;
+
+    animation:fade .8s ease;
+
+    font-size:18px;
+
+    line-height:1.8;
+}
+
+
+#message h2{
+
+    margin-bottom:20px;
+
+    font-size:45px;
+
+}
+
+
+
+@keyframes fade{
+
+from{
+
+    opacity:0;
+
+    transform:translateY(30px);
+
+}
+
+
+to{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+}
+
+
+
+
+
+/* HEARTS */
+
+
+.heart{
+
+    position:absolute;
+
+    color:white;
+
+    z-index:1;
+
+    animation:float linear forwards;
+
+}
+
+
+
+@keyframes float{
+
+from{
+
+    transform:translateY(100vh);
+
+    opacity:0;
+
+}
+
+
+20%{
+
+    opacity:1;
+
+}
+
+
+to{
+
+    transform:translateY(-120vh);
+
+    opacity:0;
+
+}
+
+}
+
+
+
+
+
+canvas{
+
+    position:absolute;
+
+    inset:0;
+
+    pointer-events:none;
+
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+
+@media (max-width:768px){
+
+    body{
+        padding:15px;
+    }
+
+
+    .container{
+
+        width:95%;
+
+        max-height:90vh;
+
+        padding:25px;
+
+        border-radius:25px;
+
+    }
+
+
+
+    h1{
+
+        font-size:55px;
+
+    }
+
+
+
+    .intro{
+
+        font-size:16px;
+
+    }
+
+
+
+    .timer-title{
+
+        font-size:20px;
+
+    }
+
+
+
+    .timer{
+
+        gap:8px;
+
+    }
+
+
+
+    .time-box{
+
+        min-width:70px;
+
+        padding:12px;
+
+    }
+
+
+
+    .time-box span{
+
+        font-size:22px;
+
+    }
+
+
+
+    button{
+
+        padding:15px 30px;
+
+        font-size:17px;
+
+    }
+
+
+
+    .buttons{
+
+        height:140px;
+
+    }
+
+
+
+    #message{
+
+        font-size:15px;
+
+    }
+
+
+
+    #message h2{
+
+        font-size:32px;
+
+    }
+
+}
+
+
+
+
+@media (max-width:480px){
+
+
+    h1{
+
+        font-size:45px;
+
+    }
+
+
+
+    .container{
+
+        padding:20px;
+
+    }
+
+
+
+    .timer{
+
+        display:grid;
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+
+
+    .time-box{
+
+        min-width:auto;
+
+    }
+
+
+
+    #yes{
+
+        padding:14px 25px;
+
+    }
+
+
+
+    #no{
+
+        padding:14px 25px;
+
+    }
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<canvas id="confetti"></canvas>
+
+
+<div class="container">
+
+
+<h1>
+Dear Hannah ❤️
+</h1>
+
+
+
+<div class="intro">
+
+
+<p>
+
+Hannah, you are one of the most beautiful parts of my life.
+
+<br><br>
+
+Your smile makes my bad days better,
+your laugh is my favourite sound,
+and every moment with you is something I treasure.
+
+</p>
+
+
+
+<div class="timer-title">
+
+❤️ Our Time Together ❤️
+
+</div>
+
+
+
+<div class="timer">
+
+
+<div class="time-box">
+
+<span id="days">0</span>
+
+Days
+
+</div>
+
+
+<div class="time-box">
+
+<span id="hours">0</span>
+
+Hours
+
+</div>
+
+
+<div class="time-box">
+
+<span id="minutes">0</span>
+
+Minutes
+
+</div>
+
+
+<div class="time-box">
+
+<span id="seconds">0</span>
+
+Seconds
+
+</div>
+
+
+</div>
+
+
+
+<p>
+
+So Hannah...
+
+<br><br>
+
+Will you go out with me? ❤️
+
+</p>
+
+
+</div>
+
+
+
+
+<div class="buttons">
+
+
+<button id="yes">
+
+YES ❤️
+
+</button>
+
+
+<button id="no">
+
+NO 😭
+
+</button>
+
+
+</div>
+
+
+
+
+
+<div id="message">
+
+<h2>
+SHE SAID YES? ❤️🥹
+ <h2>OF COURSE SHE DID</h2>
+</h2>
+
+
+<p>
+
+Hannah, you just made me the happiest person alive.
+
+<br><br>
+
+I honestly cannot explain how grateful I am to have you in my life.
+
+<br><br>
+
+Since November 12th, 2025, every moment with you has become a memory I never want to forget.
+
+<br><br>
+
+Thank you for every laugh,
+every conversation,
+every little moment,
+and every time you make me smile.
+
+<br><br>
+
+You are someone I want to keep choosing every single day.
+
+<br><br>
+
+I promise to support you,
+care for you,
+make you laugh,
+and always remind you how special you are.
+
+<br><br>
+
+I love you so much Hannah ❤️ AND HAPPY GIRLFRIENDS DAYYYYYY
+
+<br><br>
+
+Forever yours ❤️
+
+</p>
+
+
+</div>
+<script>
+
+document.addEventListener("DOMContentLoaded",()=>{
+
+
+// ===============================
+// FLOATING HEARTS
+// ===============================
+
+function createHeart(){
+
+    const heart=document.createElement("div");
+
+    heart.className="heart";
+
+    heart.textContent="❤️";
+
+
+    heart.style.left =
+    Math.random()*100+"vw";
+
+
+    heart.style.fontSize =
+    (15+Math.random()*30)+"px";
+
+
+    heart.style.animationDuration =
+    (5+Math.random()*5)+"s";
+
+
+    document.body.appendChild(heart);
+
+
+    setTimeout(()=>{
+
+        heart.remove();
+
+    },10000);
+
+}
+
+
+setInterval(createHeart,350);
+
+
+
+
+
+
+// ===============================
+// RELATIONSHIP TIMER
+// 12 NOVEMBER 2025
+// ===============================
+
+
+const startDate =
+new Date(2025,10,12,0,0,0);
+
+
+
+function updateTimer(){
+
+
+    const now=new Date();
+
+
+    const diff=now-startDate;
+
+
+    const totalSeconds =
+    Math.floor(diff/1000);
+
+
+
+    const days =
+    Math.floor(totalSeconds/(86400));
+
+
+
+    const hours =
+    Math.floor((totalSeconds%86400)/3600);
+
+
+
+    const minutes =
+    Math.floor((totalSeconds%3600)/60);
+
+
+
+    const seconds =
+    totalSeconds%60;
+
+
+
+    document.getElementById("days").textContent=days;
+
+    document.getElementById("hours").textContent=hours;
+
+    document.getElementById("minutes").textContent=minutes;
+
+    document.getElementById("seconds").textContent=seconds;
+
+
+}
+
+
+updateTimer();
+
+setInterval(updateTimer,1000);
+
+
+
+
+
+
+// ===============================
+// YES BUTTON
+// ===============================
+
+
+const yes =
+document.getElementById("yes");
+
+
+const message =
+document.getElementById("message");
+
+
+
+yes.onclick = ()=>{
+
+    message.style.display="block";
+
+    startConfetti();
+
+};
+
+
+// ===============================
+// NO BUTTON - BOUNCE INSIDE BOX
+// ===============================
+
+const no = document.getElementById("no");
+const area = document.querySelector(".buttons");
+
+
+let x = no.offsetLeft;
+let y = no.offsetTop;
+
+let vx = 2;
+let vy = 1.5;
+
+
+let mouseX = -3000;
+let mouseY = -3000;
+
+
+document.addEventListener("mousemove",(e)=>{
+
+    const rect = area.getBoundingClientRect();
+
+    mouseX = e.clientX - rect.left;
+    mouseY = e.clientY - rect.top;
+
+});
+
+
+
+function moveNo(){
+
+
+    const width = area.clientWidth;
+    const height = area.clientHeight;
+
+
+    const buttonWidth = no.offsetWidth;
+    const buttonHeight = no.offsetHeight;
+
+
+
+    const centerX = x + buttonWidth/2;
+    const centerY = y + buttonHeight/2;
+
+
+
+    const distance = Math.sqrt(
+        (mouseX-centerX)**2 +
+        (mouseY-centerY)**2
+    );
+
+
+
+    // run away when mouse gets close
+
+    if(distance < 1000){
+
+        const angle = Math.atan2(
+            centerY-mouseY,
+            centerX-mouseX
+        );
+
+
+        vx = Math.cos(angle)*4;
+        vy = Math.sin(angle)*4;
+
+    }
+
+
+
+    x += vx;
+    y += vy;
+
+
+
+    // bounce off box edges
+
+    if(x <= 0){
+
+        x = 0;
+        vx *= -1;
+
+    }
+
+
+    if(x >= width-buttonWidth){
+
+        x = width-buttonWidth;
+        vx *= -1;
+
+    }
+
+
+    if(y <= 0){
+
+        y = 0;
+        vy *= -1;
+
+    }
+
+
+    if(y >= height-buttonHeight){
+
+        y = height-buttonHeight;
+        vy *= -1;
+
+    }
+
+
+
+    no.style.left = x + "px";
+
+    no.style.top = y + "px";
+
+
+
+    requestAnimationFrame(moveNo);
+
+}
+
+
+moveNo();
+
+// ===============================
+// CONFETTI
+// ===============================
+
+
+const canvas =
+document.getElementById("confetti");
+
+
+const ctx =
+canvas.getContext("2d");
+
+
+
+function resize(){
+
+    canvas.width=window.innerWidth;
+
+    canvas.height=window.innerHeight;
+
+}
+
+
+resize();
+
+
+window.addEventListener("resize",resize);
+
+
+
+let particles=[];
+
+
+
+function startConfetti(){
+
+
+    particles=[];
+
+
+    for(let i=0;i<150;i++){
+
+
+        particles.push({
+
+            x:Math.random()*canvas.width,
+
+            y:Math.random()*canvas.height,
+
+            size:Math.random()*7+2,
+
+            speed:Math.random()*4+2,
+
+            drift:(Math.random()-0.5)*3
+
+        });
+
+
+    }
+
+
+
+    animateConfetti();
+
+
+}
+
+
+
+
+function animateConfetti(){
+
+
+    ctx.clearRect(
+
+        0,
+
+        0,
+
+        canvas.width,
+
+        canvas.height
+
+    );
+
+
+
+    particles.forEach(p=>{
+
+
+        ctx.beginPath();
+
+
+        ctx.arc(
+
+            p.x,
+
+            p.y,
+
+            p.size,
+
+            0,
+
+            Math.PI*2
+
+        );
+
+
+
+        ctx.fillStyle=
+
+        `hsl(${Math.random()*360},100%,60%)`;
+
+
+
+        ctx.fill();
+
+
+
+        p.y+=p.speed;
+
+        p.x+=p.drift;
+
+
+
+        if(p.y>canvas.height){
+
+            p.y=-10;
+
+        }
+
+
+    });
+
+
+
+    requestAnimationFrame(animateConfetti);
+
+
+}
+
+
+
+});
+
+</script>
+
+
+</body>
+
+</html>
+
+</div>
